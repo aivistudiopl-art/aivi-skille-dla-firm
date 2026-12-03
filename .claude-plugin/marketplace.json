@@ -1,0 +1,26 @@
+{
+  "name": "aivi-skille-dla-firm",
+  "owner": {
+    "name": "AIVI Studio"
+  },
+  "metadata": {
+    "description": "Darmowe wtyczki Claude Code dla trenerów, fizjoterapeutów i małych firm"
+  },
+  "plugins": [
+    {
+      "name": "rolki-trenera",
+      "source": "./plugins/rolki-trenera",
+      "description": "Rolki dla trenerów i fizjoterapeutów: skrypt, napisy, montaż, publikacja"
+    },
+    {
+      "name": "oszczedzanie-kredytow",
+      "source": "./plugins/oszczedzanie-kredytow",
+      "description": "Wycena przed płatnym generowaniem i licznik tokenów"
+    },
+    {
+      "name": "biuro-w-firmie",
+      "source": "./plugins/biuro-w-firmie",
+      "description": "Codzienne zadania biurowe w małej firmie"
+    }
+  ]
+}
